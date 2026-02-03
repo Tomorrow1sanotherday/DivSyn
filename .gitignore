@@ -1,0 +1,52 @@
+# Data and outputs
+data/
+results/
+features/
+output/
+
+# Secrets and keys
+config/key.yaml
+**/key.yaml
+**/*key*.yaml
+*.key
+.env
+.env.*
+secrets/
+**/secrets/
+
+# Large model files
+*.safetensors
+*.bin
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.h5
+*.hdf5
+checkpoints/
+wandb/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# IDE and OS
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
