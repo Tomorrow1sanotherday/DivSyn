@@ -3,6 +3,7 @@ data/
 results/
 features/
 output/
+test/
 
 # Secrets and keys
 config/key.yaml
